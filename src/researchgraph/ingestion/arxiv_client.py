@@ -1,6 +1,7 @@
 import arxiv
+from loguru import logger
 
-from researchgraph.ingestion.models import PaperMetadata
+from researchgraph.ingestion.models import CollectionSettings, PaperMetadata, TopicConfig
 
 
 def convert_to_metadata(paper: arxiv.Result) -> PaperMetadata:
@@ -24,3 +25,38 @@ def convert_to_metadata(paper: arxiv.Result) -> PaperMetadata:
         pdf_url=paper.pdf_url,
         doi=paper.doi,
     )
+
+
+class ArxivClient:
+    def __init__(self, settings: CollectionSettings):
+        self.client = arxiv.Client(
+            page_size=settings.page_size,
+            delay_seconds=settings.delay_seconds,
+            num_retries=settings.num_retries,
+        )
+
+    def search(self, topic: TopicConfig) -> list[PaperMetadata]:
+        logger.info("Searching topic: {}", topic.name)
+
+        search = arxiv.Search(
+            query=topic.query,
+            max_results=topic.max_results,
+            sort_by=arxiv.SortCriterion.Relevance,
+            sort_order=arxiv.SortOrder.Descending,
+        )
+
+        papers = []
+
+        for result in self.client.results(search):
+            metadata = convert_to_metadata(result)
+            metadata.collection_topic = topic.name
+
+            papers.append(metadata)
+
+        logger.info(
+            "Retrieved {} papers for {}",
+            len(papers),
+            topic.name,
+        )
+
+        return papers

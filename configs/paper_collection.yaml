@@ -1,0 +1,39 @@
+collection:
+  source: arxiv
+  page_size: 50
+  delay_seconds: 3.0
+  num_retries: 3
+  output_path: data/raw/papers_metadata.jsonl
+
+topics:
+  - name: transformers
+    query: 'ti:"attention is all you need" OR ti:"transformer"'
+    max_results: 6
+
+  - name: large_language_models
+    query: 'ti:"large language models"'
+    max_results: 6
+
+  - name: rag
+    query: 'ti:"retrieval augmented generation"'
+    max_results: 8
+
+  - name: fine_tuning
+    query: 'ti:"LoRA" OR ti:"QLoRA"'
+    max_results: 6
+
+  - name: quantization
+    query: 'ti:"quantization" AND abs:"language models"'
+    max_results: 6
+
+  - name: ai_agents
+    query: 'ti:"AI agents" OR ti:"multi-agent"'
+    max_results: 6
+
+  - name: knowledge_graphs
+    query: 'ti:"knowledge graph" OR ti:"GraphRAG"'
+    max_results: 6
+
+  - name: llm_evaluation
+    query: 'ti:"LLM evaluation" OR ti:"hallucination"'
+    max_results: 6

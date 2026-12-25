@@ -37,3 +37,24 @@ class PaperMetadata(BaseModel):
 
     # Collection information
     collected_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
+
+    collection_topic: str | None = None
+
+
+class TopicConfig(BaseModel):
+    name: str = Field(min_length=1)
+    query: str = Field(min_length=1)
+    max_results: int = Field(gt=0)
+
+
+class CollectionSettings(BaseModel):
+    source: str = "arxiv"
+    page_size: int = Field(default=50, gt=0)
+    delay_seconds: float = Field(default=3.0, ge=3.0)
+    num_retries: int = Field(default=3, ge=0)
+    output_path: str = Field(min_length=1)
+
+
+class CollectionConfig(BaseModel):
+    collection: CollectionSettings
+    topics: list[TopicConfig] = Field(min_length=1)
