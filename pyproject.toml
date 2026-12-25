@@ -4,10 +4,13 @@ version = "0.1.0"
 description = "Evidence-driven AI research assistant"
 requires-python = ">=3.11,<3.12"
 dependencies = [
+    "arxiv>=4.1.1",
+    "httpx>=0.29.0",
     "loguru>=0.8.0",
     "pydantic>=2.14.4",
     "pydantic-settings>=2.16.4",
     "pyyaml>=6.0.5",
+    "tenacity>=9.2.1",
 ]
 
 [build-system]
