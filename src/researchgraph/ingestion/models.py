@@ -39,6 +39,9 @@ class PaperMetadata(BaseModel):
     collected_at: datetime = Field(default_factory=lambda: datetime.now(UTC))
 
     collection_topic: str | None = None
+    file_size_bytes: int | None = Field(default=None, ge=0)
+    page_count: int | None = Field(default=None, gt=0)
+    downloaded_at: datetime | None = None
 
 
 class TopicConfig(BaseModel):
@@ -53,6 +56,9 @@ class CollectionSettings(BaseModel):
     delay_seconds: float = Field(default=3.0, ge=3.0)
     num_retries: int = Field(default=3, ge=0)
     output_path: str = Field(min_length=1)
+    pdf_directory: str = "data/raw/pdfs"
+    download_timeout: int = Field(default=60, gt=0)
+    max_file_size_mb: int = Field(default=50, gt=0)
 
 
 class CollectionConfig(BaseModel):

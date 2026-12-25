@@ -14,6 +14,17 @@ def load_collection_config(config_path: Path) -> CollectionConfig:
     return CollectionConfig.model_validate(config)
 
 
+def load_metadata(file_path: Path) -> list[PaperMetadata]:
+    papers = []
+
+    with file_path.open("r", encoding="utf-8") as file:
+        for line in file:
+            if line.strip():
+                papers.append(PaperMetadata.model_validate_json(line))
+
+    return papers
+
+
 class PaperCollector:
     def __init__(self, config: CollectionConfig):
         self.config = config

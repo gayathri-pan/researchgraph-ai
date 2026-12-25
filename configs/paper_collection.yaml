@@ -4,6 +4,9 @@ collection:
   delay_seconds: 3.0
   num_retries: 3
   output_path: data/raw/papers_metadata.jsonl
+  pdf_directory: data/raw/pdfs
+  download_timeout: 60
+  max_file_size_mb: 50
 
 topics:
   - name: transformers
