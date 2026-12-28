@@ -1,0 +1,502 @@
+[
+  {
+    "paper_id": "1703.06103",
+    "versioned_id": "1703.06103v4",
+    "title": "Modeling Relational Data with Graph Convolutional Networks",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "7f2fa4aa0ac16f46f9d2459ff432d740b5ac8c36bcea598ba95ec34ef1d126bd",
+    "page_count": 9
+  },
+  {
+    "paper_id": "1706.03762",
+    "versioned_id": "1706.03762v7",
+    "title": "Attention Is All You Need",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "bdfaa68d8984f0dc02beaca527b76f207d99b666d31d1da728ee0728182df697",
+    "page_count": 15
+  },
+  {
+    "paper_id": "1810.04805",
+    "versioned_id": "1810.04805v2",
+    "title": "BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "5692a5514787a8c6727b4ff3b726a3385798bc68e12138d1d4af83947e2acf6e",
+    "page_count": 16
+  },
+  {
+    "paper_id": "1902.00751",
+    "versioned_id": "1902.00751v2",
+    "title": "Parameter-Efficient Transfer Learning for NLP",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "7889e34caf5b786c378951be4b2f391234f5ff05ed61cba237b8281e3c94974b",
+    "page_count": 13
+  },
+  {
+    "paper_id": "1907.11692",
+    "versioned_id": "1907.11692v1",
+    "title": "RoBERTa: A Robustly Optimized BERT Pretraining Approach",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "76a3872d244793563a5b000b818cbaf0ca8972ab1145d32be474c05b2a8f3070",
+    "page_count": 13
+  },
+  {
+    "paper_id": "1910.10683",
+    "versioned_id": "1910.10683v4",
+    "title": "Exploring the Limits of Transfer Learning with a Unified Text-to-Text Transformer",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "ad07e47cedf437a4156419ce5d3076e08a3e59bbfd6dac7cc53df1009cdcbe7f",
+    "page_count": 67
+  },
+  {
+    "paper_id": "1911.06136",
+    "versioned_id": "1911.06136v3",
+    "title": "KEPLER: A Unified Model for Knowledge Embedding and Pre-trained Language Representation",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "9dae5caad734bc65b64502b047e12c66fa0e2a7927bb2d7fe50e60b66e6d00b3",
+    "page_count": 18
+  },
+  {
+    "paper_id": "2004.04906",
+    "versioned_id": "2004.04906v3",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f",
+    "page_count": 13
+  },
+  {
+    "paper_id": "2004.05150",
+    "versioned_id": "2004.05150v2",
+    "title": "Longformer: The Long-Document Transformer",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "053756b54e2d3462d4690b3aed489c962f17df7c3531865e47374c4a651f526c",
+    "page_count": 17
+  },
+  {
+    "paper_id": "2005.11401",
+    "versioned_id": "2005.11401v4",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "page_count": 19
+  },
+  {
+    "paper_id": "2005.14165",
+    "versioned_id": "2005.14165v4",
+    "title": "Language Models are Few-Shot Learners",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "97fd272f1fdfc18677462d0292f5fbf26ca86b4d1b485c2dba03269b643a0e83",
+    "page_count": 75
+  },
+  {
+    "paper_id": "2007.01282",
+    "versioned_id": "2007.01282v2",
+    "title": "Leveraging Passage Retrieval with Generative Models for Open Domain Question Answering",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "f1ee7e927c3fb31beb2146f8c205692a91b40dadd65d80e025c6686e4d430953",
+    "page_count": 6
+  },
+  {
+    "paper_id": "2009.03300",
+    "versioned_id": "2009.03300v3",
+    "title": "Measuring Massive Multitask Language Understanding",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "d3a7b0f8589f5365ebfd34a3876a9a8b3fde83e0adb9ed19ccf8f0034bb48fc1",
+    "page_count": 27
+  },
+  {
+    "paper_id": "2101.00190",
+    "versioned_id": "2101.00190v1",
+    "title": "Prefix-Tuning: Optimizing Continuous Prompts for Generation",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "56b91b52fc2808809340fd2864bfffed95fdc154f30dfdcaa71c4392aabd7479",
+    "page_count": 15
+  },
+  {
+    "paper_id": "2106.09685",
+    "versioned_id": "2106.09685v2",
+    "title": "LoRA: Low-Rank Adaptation of Large Language Models",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "e9a0d3128767db616085dc0f4e6e455e672e89af823e8ed1282793682787395a",
+    "page_count": 26
+  },
+  {
+    "paper_id": "2109.07958",
+    "versioned_id": "2109.07958v2",
+    "title": "TruthfulQA: Measuring How Models Mimic Human Falsehoods",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "6e86175861d24d075bbd8fec987cbdabd0d6332700b001a1ccf335fa72f541b2",
+    "page_count": 39
+  },
+  {
+    "paper_id": "2203.15556",
+    "versioned_id": "2203.15556v1",
+    "title": "Training Compute-Optimal Large Language Models",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "3fd3632a8ef48171bd25282990221d49535d75356192f068b3b2ebe08f2aedd4",
+    "page_count": 36
+  },
+  {
+    "paper_id": "2204.02311",
+    "versioned_id": "2204.02311v5",
+    "title": "PaLM: Scaling Language Modeling with Pathways",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "1e88f1f3027cd1abecb1713c1c08a89137c7730582549ec7ca78ca329f3f975d",
+    "page_count": 87
+  },
+  {
+    "paper_id": "2205.14135",
+    "versioned_id": "2205.14135v2",
+    "title": "FlashAttention: Fast and Memory-Efficient Exact Attention with IO-Awareness",
+    "topics": [
+      "transformers"
+    ],
+    "sha256": "ca7f9fda10b90fc05dd291a3accc85e9c1a4a860b99b31928dab03ed3fcb14e4",
+    "page_count": 34
+  },
+  {
+    "paper_id": "2208.07339",
+    "versioned_id": "2208.07339v2",
+    "title": "LLM.int8(): 8-bit Matrix Multiplication for Transformers at Scale",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "40da3ce2d38eb3baa8b638cab093bd048178205c1eb4d0671e79c108f72906bf",
+    "page_count": 20
+  },
+  {
+    "paper_id": "2210.03629",
+    "versioned_id": "2210.03629v3",
+    "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "f285b0971ae4a790e402fb93966bed3adde2cf0a04977d08b2b40d6ab0cace69",
+    "page_count": 33
+  },
+  {
+    "paper_id": "2210.17323",
+    "versioned_id": "2210.17323v2",
+    "title": "GPTQ: Accurate Post-Training Quantization for Generative Pre-trained Transformers",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "35e339171cd48bbf8dda246bd018b11aa33a5cda0c4a1587cdae574208f56396",
+    "page_count": 16
+  },
+  {
+    "paper_id": "2211.09110",
+    "versioned_id": "2211.09110v2",
+    "title": "Holistic Evaluation of Language Models",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "30970bda8958a1a8adf6a0a82feef9728331840288b7d2b49368bac87fd25f18",
+    "page_count": 162
+  },
+  {
+    "paper_id": "2211.10438",
+    "versioned_id": "2211.10438v7",
+    "title": "SmoothQuant: Accurate and Efficient Post-Training Quantization for Large Language Models",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "d17856490ff664a99f8d08fe76eabd83219ed048cd1bc18ce3d0571e71056ff8",
+    "page_count": 13
+  },
+  {
+    "paper_id": "2212.10496",
+    "versioned_id": "2212.10496v1",
+    "title": "Precise Zero-Shot Dense Retrieval without Relevance Labels",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "dc0ae3c5584ed146beee122e6a9ad9c48547dde048d53e9be8435d8f1d354531",
+    "page_count": 11
+  },
+  {
+    "paper_id": "2302.04761",
+    "versioned_id": "2302.04761v1",
+    "title": "Toolformer: Language Models Can Teach Themselves to Use Tools",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "6d7483d94653008e40c2058a1c22441c92e3713dae278b6361e8efc447c99522",
+    "page_count": 17
+  },
+  {
+    "paper_id": "2302.13971",
+    "versioned_id": "2302.13971v1",
+    "title": "LLaMA: Open and Efficient Foundation Language Models",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "2e663675ae36ad12adb2f5a05281bac2747ecf8d23d92bedd9f937a89fee7136",
+    "page_count": 27
+  },
+  {
+    "paper_id": "2303.10512",
+    "versioned_id": "2303.10512v2",
+    "title": "AdaLoRA: Adaptive Budget Allocation for Parameter-Efficient Fine-Tuning",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "7afe399a4d0c5cf37c956b0a8afb2294c2d2b289608162b4e49bddecc3b311ef",
+    "page_count": 17
+  },
+  {
+    "paper_id": "2303.11366",
+    "versioned_id": "2303.11366v4",
+    "title": "Reflexion: Language Agents with Verbal Reinforcement Learning",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "6059b6f89fea9959bd3dab553fbb97756a3dfb1b15e3cbab2fbf3ab6664333bd",
+    "page_count": 19
+  },
+  {
+    "paper_id": "2305.14251",
+    "versioned_id": "2305.14251v2",
+    "title": "FActScore: Fine-grained Atomic Evaluation of Factual Precision in Long Form Text Generation",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "88f7542131228f320829a67678f5dec2b069a72acf3852b3e563f0c1d03fc8ff",
+    "page_count": 25
+  },
+  {
+    "paper_id": "2305.14314",
+    "versioned_id": "2305.14314v1",
+    "title": "QLoRA: Efficient Finetuning of Quantized LLMs",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "33a4e757c19d6ea8d3cca8958fce8fe405e290272e135c99ee66065c775d5bd1",
+    "page_count": 26
+  },
+  {
+    "paper_id": "2305.16291",
+    "versioned_id": "2305.16291v2",
+    "title": "Voyager: An Open-Ended Embodied Agent with Large Language Models",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "769a4e33ddeeb73870849232eece49afe882c2d146362e33917ccb432ba0efb8",
+    "page_count": 42
+  },
+  {
+    "paper_id": "2306.00978",
+    "versioned_id": "2306.00978v6",
+    "title": "AWQ: Activation-aware Weight Quantization for LLM Compression and Acceleration",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "6e35c8fe7af1f18a5c48dd2524629d859a2013a91d4b3666b554705287a17764",
+    "page_count": 15
+  },
+  {
+    "paper_id": "2306.05685",
+    "versioned_id": "2306.05685v4",
+    "title": "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "1574982845157569b85c1214bfa9987000384d7a5e3b5fbdcc5a29afec59cb81",
+    "page_count": 29
+  },
+  {
+    "paper_id": "2306.07629",
+    "versioned_id": "2306.07629v4",
+    "title": "SqueezeLLM: Dense-and-Sparse Quantization",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "9781d343dbe73e5353f5500d0e0732006c941bf3fdcd0d70cbc59f89622ec821",
+    "page_count": 23
+  },
+  {
+    "paper_id": "2306.08302",
+    "versioned_id": "2306.08302v3",
+    "title": "Unifying Large Language Models and Knowledge Graphs: A Roadmap",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "6c78ef676eb57d4612165b10db286e53a32bd00aa1f7afccddd35adea4ee66eb",
+    "page_count": 28
+  },
+  {
+    "paper_id": "2307.03172",
+    "versioned_id": "2307.03172v3",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+    "page_count": 18
+  },
+  {
+    "paper_id": "2307.09288",
+    "versioned_id": "2307.09288v2",
+    "title": "Llama 2: Open Foundation and Fine-Tuned Chat Models",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "1df284ce95f783002074bfe8f21d47c646b396ceb1736ea3ec0ea212fc070d91",
+    "page_count": 77
+  },
+  {
+    "paper_id": "2308.00352",
+    "versioned_id": "2308.00352v7",
+    "title": "MetaGPT: Meta Programming for A Multi-Agent Collaborative Framework",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "17582e47647fac8eaa3681feade41c8408310c4133acc5c6823565fbe880e1ac",
+    "page_count": 29
+  },
+  {
+    "paper_id": "2308.08155",
+    "versioned_id": "2308.08155v2",
+    "title": "AutoGen: Enabling Next-Gen LLM Applications via Multi-Agent Conversation",
+    "topics": [
+      "ai_agents"
+    ],
+    "sha256": "fcf8b1acae6b1bd6f14c92463caa9726828bf998234ba9f10c2411087897c96b",
+    "page_count": 43
+  },
+  {
+    "paper_id": "2309.15217",
+    "versioned_id": "2309.15217v2",
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+    "topics": [
+      "llm_evaluation"
+    ],
+    "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb",
+    "page_count": 8
+  },
+  {
+    "paper_id": "2310.06825",
+    "versioned_id": "2310.06825v1",
+    "title": "Mistral 7B",
+    "topics": [
+      "large_language_models"
+    ],
+    "sha256": "dfbac4e7035344b305c947481f2e7e8a02f7a24a563917eb6e47f6591d14c5ae",
+    "page_count": 9
+  },
+  {
+    "paper_id": "2310.11511",
+    "versioned_id": "2310.11511v1",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+    "page_count": 30
+  },
+  {
+    "paper_id": "2401.15884",
+    "versioned_id": "2401.15884v3",
+    "title": "Corrective Retrieval Augmented Generation",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "975aa1fd3c1b603126e93ff99d6504858b61301bf1d34c9df88ebe53a0b026cb",
+    "page_count": 16
+  },
+  {
+    "paper_id": "2402.09353",
+    "versioned_id": "2402.09353v6",
+    "title": "DoRA: Weight-Decomposed Low-Rank Adaptation",
+    "topics": [
+      "fine_tuning"
+    ],
+    "sha256": "f048986e4d0b1c5b0a3f6c3c709ab245a5bcb993aa92704d6170304b413f08a4",
+    "page_count": 23
+  },
+  {
+    "paper_id": "2402.17764",
+    "versioned_id": "2402.17764v1",
+    "title": "The Era of 1-bit LLMs: All Large Language Models are in 1.58 Bits",
+    "topics": [
+      "quantization"
+    ],
+    "sha256": "bcd625e89f95c39dc9143af4174978fcf2467eb9659d86f8da448d7d9366c332",
+    "page_count": 8
+  },
+  {
+    "paper_id": "2403.14403",
+    "versioned_id": "2403.14403v2",
+    "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+    "topics": [
+      "rag"
+    ],
+    "sha256": "12d262c682626c26a98bdafc7ec5dc6af3fae8247d26d4f2c712b1599dafce62",
+    "page_count": 15
+  },
+  {
+    "paper_id": "2404.16130",
+    "versioned_id": "2404.16130v2",
+    "title": "From Local to Global: A Graph RAG Approach to Query-Focused Summarization",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "730f1a9f38d16689900969a3eeeb1b31e45eda1dcc1f37a043afa90aff76c867",
+    "page_count": 26
+  },
+  {
+    "paper_id": "2405.14831",
+    "versioned_id": "2405.14831v3",
+    "title": "HippoRAG: Neurobiologically Inspired Long-Term Memory for Large Language Models",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "14671c78fc7de99d83bb9e52e2d5b335d4756066925e67df1a25c0e272133aad",
+    "page_count": 31
+  },
+  {
+    "paper_id": "2410.05779",
+    "versioned_id": "2410.05779v3",
+    "title": "LightRAG: Simple and Fast Retrieval-Augmented Generation",
+    "topics": [
+      "knowledge_graphs"
+    ],
+    "sha256": "bd72eebf611df1366b251c16ce4eac7aac699e519783c586feb2c5c43899347a",
+    "page_count": 16
+  }
+]

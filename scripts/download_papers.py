@@ -24,12 +24,21 @@ def main() -> None:
         help="Maximum number of metadata records to process",
     )
 
+    parser.add_argument(
+        "--curated",
+        action="store_true",
+        help="Download the curated research corpus",
+    )
+
     args = parser.parse_args()
 
     if args.limit is not None and args.limit <= 0:
         parser.error("--limit must be greater than zero")
 
     config = load_collection_config(Path("configs/paper_collection.yaml"))
+
+    if args.curated:
+        config.collection.output_path = "data/raw/curated_metadata.jsonl"
 
     metadata_path = Path(config.collection.output_path)
 

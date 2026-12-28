@@ -1,0 +1,71 @@
+dataset:
+  name: researchgraph-corpus
+  version: "1.0"
+  expected_count: 50
+
+topics:
+  transformers:
+    - "1706.03762" # Attention Is All You Need
+    - "1810.04805" # BERT
+    - "1907.11692" # RoBERTa
+    - "1910.10683" # T5
+    - "2004.05150" # Longformer
+    - "2205.14135" # FlashAttention
+
+  large_language_models:
+    - "2005.14165" # GPT-3
+    - "2203.15556" # Chinchilla
+    - "2204.02311" # PaLM
+    - "2302.13971" # LLaMA
+    - "2307.09288" # Llama 2
+    - "2310.06825" # Mistral 7B
+
+  rag:
+    - "2005.11401" # Original RAG
+    - "2004.04906" # Dense Passage Retrieval
+    - "2007.01282" # Fusion-in-Decoder
+    - "2212.10496" # HyDE
+    - "2310.11511" # Self-RAG
+    - "2401.15884" # Corrective RAG
+    - "2403.14403" # Adaptive-RAG
+    - "2307.03172" # Lost in the Middle
+
+  fine_tuning:
+    - "2106.09685" # LoRA
+    - "2305.14314" # QLoRA
+    - "1902.00751" # Adapters
+    - "2101.00190" # Prefix-Tuning
+    - "2303.10512" # AdaLoRA
+    - "2402.09353" # DoRA
+
+  quantization:
+    - "2208.07339" # LLM.int8
+    - "2210.17323" # GPTQ
+    - "2211.10438" # SmoothQuant
+    - "2306.00978" # AWQ
+    - "2306.07629" # SqueezeLLM
+    - "2402.17764" # BitNet b1.58
+
+  ai_agents:
+    - "2210.03629" # ReAct
+    - "2302.04761" # Toolformer
+    - "2303.11366" # Reflexion
+    - "2308.08155" # AutoGen
+    - "2308.00352" # MetaGPT
+    - "2305.16291" # Voyager
+
+  knowledge_graphs:
+    - "2404.16130" # GraphRAG
+    - "2405.14831" # HippoRAG
+    - "2410.05779" # LightRAG
+    - "1703.06103" # R-GCN
+    - "1911.06136" # KEPLER
+    - "2306.08302" # LLM and Knowledge Graph Survey
+
+  llm_evaluation:
+    - "2009.03300" # MMLU
+    - "2109.07958" # TruthfulQA
+    - "2211.09110" # HELM
+    - "2306.05685" # LLM-as-a-Judge
+    - "2309.15217" # RAGAS
+    - "2305.14251" # FActScore
