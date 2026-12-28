@@ -1,4 +1,5 @@
 from datetime import UTC, datetime
+from typing import Literal
 
 from pydantic import BaseModel, ConfigDict, Field, HttpUrl
 
@@ -42,6 +43,18 @@ class PaperMetadata(BaseModel):
     file_size_bytes: int | None = Field(default=None, ge=0)
     page_count: int | None = Field(default=None, gt=0)
     downloaded_at: datetime | None = None
+
+    download_status: Literal[
+        "pending",
+        "downloaded",
+        "failed",
+        "duplicate",
+    ] = "pending"
+
+    download_error: str | None = None
+    download_attempts: int = Field(default=0, ge=0)
+    duplicate_of: str | None = None
+    collection_topics: list[str] = Field(default_factory=list)
 
 
 class TopicConfig(BaseModel):

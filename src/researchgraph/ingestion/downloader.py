@@ -106,3 +106,23 @@ class PDFDownloader:
 
         finally:
             temp_path.unlink(missing_ok=True)
+
+    def is_download_valid(self, paper: PaperMetadata) -> bool:
+        if not paper.local_pdf_path or not paper.file_hash:
+            return False
+        file_path = Path(paper.local_pdf_path)
+
+        if not file_path.is_file():
+            return False
+
+        try:
+            current_hash = self.calculate_hash(file_path)
+            return current_hash == paper.file_hash
+
+        except OSError as error:
+            logger.warning(
+                "Unable to verify {}: {}",
+                paper.paper_id,
+                error,
+            )
+            return False

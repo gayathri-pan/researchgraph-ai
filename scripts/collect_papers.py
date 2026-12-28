@@ -6,7 +6,9 @@ from researchgraph.core.logger import setup_logger
 from researchgraph.ingestion.collector import (
     PaperCollector,
     load_collection_config,
+    load_metadata,
 )
+from researchgraph.ingestion.deduplicator import deduplicate_papers
 
 
 def main() -> None:
@@ -18,7 +20,13 @@ def main() -> None:
 
     collector = PaperCollector(config)
 
-    papers = collector.collect()
+    metadata_path = Path(config.collection.output_path)
+
+    existing_papers = load_metadata(metadata_path) if metadata_path.exists() else []
+
+    new_papers = collector.collect()
+
+    papers = deduplicate_papers(existing_papers + new_papers)
 
     if not papers:
         raise RuntimeError("No research papers collected")

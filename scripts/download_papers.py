@@ -1,21 +1,33 @@
-import time
+import argparse
 from pathlib import Path
 
-import httpx
-import pymupdf
 from loguru import logger
 
 from researchgraph.core.logger import setup_logger
 from researchgraph.ingestion.collector import (
-    PaperCollector,
     load_collection_config,
     load_metadata,
 )
-from researchgraph.ingestion.downloader import PDFDownloader
+from researchgraph.ingestion.deduplicator import deduplicate_papers
+from researchgraph.ingestion.download_manager import DownloadManager
 
 
 def main() -> None:
     setup_logger()
+
+    parser = argparse.ArgumentParser()
+
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=None,
+        help="Maximum number of metadata records to process",
+    )
+
+    args = parser.parse_args()
+
+    if args.limit is not None and args.limit <= 0:
+        parser.error("--limit must be greater than zero")
 
     config = load_collection_config(Path("configs/paper_collection.yaml"))
 
@@ -23,53 +35,31 @@ def main() -> None:
 
     papers = load_metadata(metadata_path)
 
-    downloader = PDFDownloader(config.collection)
-    collector = PaperCollector(config)
+    unique_papers = deduplicate_papers(papers)
 
-    successful = 0
-    failed = 0
+    logger.info("Original records: {}", len(papers))
+    logger.info("Unique revisions: {}", len(unique_papers))
+    logger.info(
+        "Duplicate records removed: {}",
+        len(papers) - len(unique_papers),
+    )
 
-    # Download only three papers for initial testing.
-    selected_papers = papers[:3]
+    manager = DownloadManager(config)
 
-    with httpx.Client(
-        follow_redirects=True,
-        trust_env=True,
-        headers={"User-Agent": "ResearchGraphAI/0.1"},
-    ) as client:
-        for index, paper in enumerate(selected_papers, start=1):
-            logger.info(
-                "Processing {}/{}",
-                index,
-                len(selected_papers),
-            )
+    summary = manager.run(
+        unique_papers,
+        limit=args.limit,
+    )
 
-            try:
-                downloader.download(paper, client)
-                successful += 1
+    logger.info("Ingestion Summary")
 
-            except (
-                httpx.HTTPError,
-                ValueError,
-                OSError,
-                pymupdf.FileDataError,
-            ) as error:
-                logger.error(
-                    "Download failed for {}: {}",
-                    paper.paper_id,
-                    error,
-                )
-                failed += 1
+    for status, count in summary.items():
+        logger.info("{}: {}", status, count)
 
-            collector.save_metadata(papers)
-
-            if index < len(selected_papers):
-                time.sleep(config.collection.delay_seconds)
-
-    logger.info("Download Summary")
-    logger.info("Total attempted: {}", len(selected_papers))
-    logger.info("Successful: {}", successful)
-    logger.info("Failed: {}", failed)
+    if summary["failed"]:
+        logger.warning("Ingestion completed with failures")
+    else:
+        logger.success("Ingestion completed successfully")
 
 
 if __name__ == "__main__":
