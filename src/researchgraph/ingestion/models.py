@@ -1,7 +1,7 @@
 from datetime import UTC, datetime
 from typing import Literal
-from pydantic import model_validator
-from pydantic import BaseModel, ConfigDict, Field, HttpUrl
+
+from pydantic import BaseModel, ConfigDict, Field, HttpUrl, model_validator
 
 
 class PaperMetadata(BaseModel):
@@ -78,10 +78,12 @@ class CollectionConfig(BaseModel):
     collection: CollectionSettings
     topics: list[TopicConfig] = Field(min_length=1)
 
+
 class DatasetInfo(BaseModel):
     name: str
     version: str
     expected_count: int = Field(gt=0)
+
 
 class CuratedConfig(BaseModel):
     dataset: DatasetInfo
@@ -89,16 +91,11 @@ class CuratedConfig(BaseModel):
 
     @model_validator(mode="after")
     def validate_paper_count(self):
-        unique_ids = {
-            paper_id
-            for ids in self.topics.values()
-            for paper_id in ids
-        }
+        unique_ids = {paper_id for ids in self.topics.values() for paper_id in ids}
 
         if len(unique_ids) != self.dataset.expected_count:
             raise ValueError(
-                f"Expected {self.dataset.expected_count} unique papers, "
-                f"found {len(unique_ids)}"
+                f"Expected {self.dataset.expected_count} unique papers, found {len(unique_ids)}"
             )
 
         return self

@@ -38,17 +38,9 @@ class CuratedCollector:
             for paper_id in paper_ids:
                 topic_mapping.setdefault(paper_id, set()).add(topic)
 
-        papers = {
-            paper.paper_id: paper
-            for paper in existing
-            if paper.paper_id in topic_mapping
-        }
+        papers = {paper.paper_id: paper for paper in existing if paper.paper_id in topic_mapping}
 
-        missing_ids = [
-            paper_id
-            for paper_id in topic_mapping
-            if paper_id not in papers
-        ]
+        missing_ids = [paper_id for paper_id in topic_mapping if paper_id not in papers]
 
         logger.info("Existing papers: {}", len(papers))
         logger.info("Missing papers: {}", len(missing_ids))
@@ -68,9 +60,7 @@ class CuratedCollector:
         missing = set(topic_mapping) - set(papers)
 
         if missing:
-            raise RuntimeError(
-                f"Missing paper IDs: {sorted(missing)}"
-            )
+            raise RuntimeError(f"Missing paper IDs: {sorted(missing)}")
 
         for paper_id, paper in papers.items():
             topics = topic_mapping[paper_id]
@@ -78,7 +68,4 @@ class CuratedCollector:
             paper.collection_topics = sorted(topics)
             paper.collection_topic = sorted(topics)[0]
 
-        return [
-            papers[paper_id]
-            for paper_id in topic_mapping
-        ]
+        return [papers[paper_id] for paper_id in topic_mapping]
