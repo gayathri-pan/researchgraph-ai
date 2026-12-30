@@ -48,7 +48,8 @@ def test_idempotent_download(
     status = manager.process_paper(sample_paper, client)
 
     assert status == "skipped"
-    client.stream.assert_not_called()  # It verifies that our application never attempted another download.
+    # Verify that the application never attempted another download.
+    client.stream.assert_not_called()
 
 
 def test_failed_download(

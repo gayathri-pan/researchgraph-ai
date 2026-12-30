@@ -43,3 +43,7 @@ __pycache__/
 htmlcov/
 .ruff_cache/
 .mypy_cache/
+
+# Ground truth annotations
+data/evaluation/extraction/**/*.json
+data/evaluation/extraction/**/*.bak
